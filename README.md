@@ -47,6 +47,7 @@ Open <http://localhost:8000/>. Opening `index.html` directly may work, but a loc
 ├── styles.css                # Visual design and responsive behavior
 ├── script.js                 # Quiz data, scoring, audio, and scene control
 ├── FNaF Game Characters/     # Character, introduction, and ending images
+├── ASSETS.md                 # Image provenance and redistribution terms
 ├── scripts/validate-static.mjs
 └── .github/                  # Contribution templates and validation workflow
 ```
@@ -89,4 +90,4 @@ Please do not disclose suspected vulnerabilities in a public issue. Follow the p
 
 ## License
 
-The project source is available under the [MIT License](LICENSE). The MIT license does not grant rights to third-party Five Nights at Freddy's names, characters, or artwork.
+The project source is available under the [MIT License](LICENSE). Image provenance and the maintainer's limited redistribution permission are documented in [ASSETS.md](ASSETS.md). The MIT License and asset permission do not grant rights to third-party Five Nights at Freddy's names, characters, designs, trademarks, or other intellectual property.
