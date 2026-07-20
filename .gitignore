@@ -2,3 +2,13 @@
 .DS_Store
 # Windows
 Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Local tooling
+node_modules/
+coverage/
+*.log
