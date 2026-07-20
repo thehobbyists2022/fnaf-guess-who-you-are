@@ -29,6 +29,7 @@ Manually exercise the intro, all 20 questions, result, music toggle, and ending 
 - Preserve existing gameplay, questions, character set, scoring intent, results, artwork, audio, and jump-scare ending unless the maintainers explicitly approve a change.
 - Make focused fixes; do not perform a large rewrite or add a framework.
 - Do not add dependencies without a demonstrated need and explicit maintenance justification.
+- Keep `ASSETS.md` current when adding or replacing images; record source, creation method, permission, attribution, and third-party rights limitations.
 - Never invent metrics, users, popularity, contributors, releases, dates, project history, affiliations, features, test results, or deployment status.
 - Confirm bugs from code or reproduction before changing behavior.
 - Treat accessibility and responsive design checks as required for user-interface changes.

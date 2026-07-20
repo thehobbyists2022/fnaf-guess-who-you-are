@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Image provenance, creation method, inventory, and redistribution limitations in `ASSETS.md`.
 - Community health files, contribution templates, and security reporting guidance.
 - Lightweight GitHub Actions validation for the static project.
 - Keyboard focus, semantic progress, skip navigation, responsive touch targets, and reduced-motion support.
